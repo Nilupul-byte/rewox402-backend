@@ -1,0 +1,38 @@
+{
+  "name": "tipx402-backend",
+  "version": "1.0.0",
+  "description": "TipX402 Backend API - Social tipping on X with x402 protocol",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "echo \"Tests coming soon\" && exit 0"
+  },
+  "keywords": [
+    "tipx402",
+    "x402",
+    "avalanche",
+    "web3",
+    "twitter",
+    "tipping"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@ai-sdk/openai": "^2.0.76",
+    "ai": "^5.0.106",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.9.0",
+    "express": "^4.18.2",
+    "nanoid": "^5.0.4",
+    "thirdweb": "^5.114.1",
+    "twitter-api-v2": "^1.28.0",
+    "uuid": "^9.0.1",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

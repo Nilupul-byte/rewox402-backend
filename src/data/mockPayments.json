@@ -1,0 +1,15 @@
+{
+  "usdc_test_1764835919248_reworby": {
+    "paymentId": "usdc_test_1764835919248_reworby",
+    "recipient": "@reworby",
+    "amount": "0.01",
+    "token": "USDC",
+    "sender": "TipX402 AVAX Agent",
+    "message": "Test payment from TipX402! Claim your 0.01 USDC",
+    "status": "pending",
+    "createdAt": 1764835919248,
+    "claimable": true,
+    "network": "Avalanche Fuji",
+    "txHash": null
+  }
+}
